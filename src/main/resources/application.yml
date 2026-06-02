@@ -1,0 +1,16 @@
+spring:
+  cache:
+    type: redis
+    #redis:
+      #time-to-live: 5000 # 5 seconds
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+logging:
+  level:
+    org.springframework.cache: TRACE
+
+server:
+  port: 8081
